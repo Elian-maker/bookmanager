@@ -4,7 +4,7 @@ class Conexion {
     private static string $host = "mysql-elian-maker.alwaysdata.net";
     private static string $db   = "elian-maker_dblibreria";
     private static string $user = "elian-maker";
-    private static string $pass = "H#N37Gi4S@Shik8";
+    private static string $pass = "-----";
     private static string $charset = "utf8mb4";
 
     public static function conectar(): PDO {
